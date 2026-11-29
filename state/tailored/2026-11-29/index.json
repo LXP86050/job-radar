@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "job_id": "greenhouse:reddit:7950520",
+    "company": "reddit",
+    "role": "Senior Software Engineer - DevX",
+    "location": "San Francisco",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/7950520",
+    "score": 96,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 9,
+    "matched_skills": 9,
+    "pdf": "state/tailored/2026-11-29/reddit-senior-software-engineer-devx-96-7950520.pdf",
+    "docx": "state/tailored/2026-11-29/reddit-senior-software-engineer-devx-96-7950520.docx"
+  },
+  {
+    "job_id": "weworkremotely:airbnb-staff-software-engineer-cloud-infrastructure",
+    "company": "Airbnb",
+    "role": "Staff Software Engineer, Cloud Infrastructure",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
+    "score": 94,
+    "source": "weworkremotely",
+    "coverage": 100,
+    "jd_skills": 9,
+    "matched_skills": 9,
+    "pdf": "state/tailored/2026-11-29/airbnb-staff-software-engineer-cloud-infrastructure-94-tructure.pdf",
+    "docx": "state/tailored/2026-11-29/airbnb-staff-software-engineer-cloud-infrastructure-94-tructure.docx"
+  },
+  {
+    "job_id": "weworkremotely:twilio-machine-learning-engineer-l3",
+    "company": "Twilio",
+    "role": "Machine Learning Engineer (L3)",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3",
+    "score": 91,
+    "source": "weworkremotely",
+    "coverage": 100,
+    "jd_skills": 7,
+    "matched_skills": 7,
+    "pdf": "state/tailored/2026-11-29/twilio-machine-learning-engineer-l3-91-gineerl3.pdf",
+    "docx": "state/tailored/2026-11-29/twilio-machine-learning-engineer-l3-91-gineerl3.docx"
+  },
+  {
+    "job_id": "weworkremotely:twilio-machine-learning-engineer-2",
+    "company": "Twilio",
+    "role": "Machine Learning Engineer 2",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-2",
+    "score": 88,
+    "source": "weworkremotely",
+    "coverage": 100,
+    "jd_skills": 9,
+    "matched_skills": 9,
+    "pdf": "state/tailored/2026-11-29/twilio-machine-learning-engineer-2-88-ngineer2.pdf",
+    "docx": "state/tailored/2026-11-29/twilio-machine-learning-engineer-2-88-ngineer2.docx"
+  }
+]
