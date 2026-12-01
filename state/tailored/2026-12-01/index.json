@@ -1,0 +1,58 @@
+[
+  {
+    "job_id": "greenhouse:thetradedesk:5301298007",
+    "company": "thetradedesk",
+    "role": "Staff Software Engineer, Agentic Applications",
+    "location": "New York",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5301298007",
+    "score": 99,
+    "source": "greenhouse",
+    "coverage": 93,
+    "jd_skills": 15,
+    "matched_skills": 14,
+    "pdf": "state/tailored/2026-12-01/thetradedesk-staff-software-engineer-agentic-applications-99-01298007.pdf",
+    "docx": "state/tailored/2026-12-01/thetradedesk-staff-software-engineer-agentic-applications-99-01298007.docx"
+  },
+  {
+    "job_id": "weworkremotely:upstart-senior-data-platform-engineer",
+    "company": "Upstart",
+    "role": "Senior Data Platform Engineer",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer",
+    "score": 95,
+    "source": "weworkremotely",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-01/upstart-senior-data-platform-engineer-95-engineer.pdf",
+    "docx": "state/tailored/2026-12-01/upstart-senior-data-platform-engineer-95-engineer.docx"
+  },
+  {
+    "job_id": "weworkremotely:maven-clinic-staff-software-engineer-backend-engineering",
+    "company": "Maven Clinic",
+    "role": "Staff Software Engineer, Backend Engineering",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering",
+    "score": 94,
+    "source": "weworkremotely",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-01/maven-clinic-staff-software-engineer-backend-engineering-94-ineering.pdf",
+    "docx": "state/tailored/2026-12-01/maven-clinic-staff-software-engineer-backend-engineering-94-ineering.docx"
+  },
+  {
+    "job_id": "weworkremotely:maven-clinic-staff-software-engineer-identity-platform",
+    "company": "Maven Clinic",
+    "role": "Staff Software Engineer, Identity Platform",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
+    "score": 94,
+    "source": "weworkremotely",
+    "coverage": 94,
+    "jd_skills": 16,
+    "matched_skills": 15,
+    "pdf": "state/tailored/2026-12-01/maven-clinic-staff-software-engineer-identity-platform-94-platform.pdf",
+    "docx": "state/tailored/2026-12-01/maven-clinic-staff-software-engineer-identity-platform-94-platform.docx"
+  }
+]
