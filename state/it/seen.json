@@ -29,6 +29,7 @@
   "greenhouse:alpaca:6241653004": "2026-11-03",
   "greenhouse:alpaca:6241656004": "2026-11-03",
   "greenhouse:alpaca:6267351004": "2026-11-24",
+  "greenhouse:attentive:4531646009": "2026-12-04",
   "greenhouse:braze:8071700": "2026-10-23",
   "greenhouse:braze:8077454": "2026-10-23",
   "greenhouse:braze:8077456": "2026-10-23",
@@ -164,6 +165,7 @@
   "greenhouse:zscaler:5200385007": "2026-10-20",
   "greenhouse:zscaler:5208829007": "2026-10-29",
   "greenhouse:zscaler:5252248007": "2026-10-05",
+  "greenhouse:zscaler:5256470007": "2026-12-04",
   "greenhouse:zscaler:5268021007": "2026-10-24",
   "greenhouse:zscaler:5277461007": "2026-11-18",
   "weworkremotely:abnormal-enterprise-platform-engineer-emea": "2026-12-03",
@@ -182,7 +184,9 @@
   "weworkremotely:gomining-senior-devops-platform-engineer-gcp": "2026-11-16",
   "weworkremotely:halcyon-senior-backend-cloud-engineer": "2026-11-09",
   "weworkremotely:knack-cloud-engineer-1": "2026-11-11",
+  "weworkremotely:mercury-senior-infrastructure-engineer": "2026-12-04",
   "weworkremotely:paxos-senior-application-security-engineer": "2026-11-27",
+  "weworkremotely:ping-identity-senior-site-reliability-engineer": "2026-12-04",
   "weworkremotely:prove-site-reliability-engineer-sr-site-reliability-engineer": "2026-11-20",
   "weworkremotely:upstart-principal-platform-security-engineer": "2026-11-27",
   "weworkremotely:upstart-senior-data-platform-engineer": "2026-12-01",
@@ -252,6 +256,5 @@
   "workday:workday/Workday:/job/USAVAReston/Analytics-Sr-Software-Engineer--US-Federal-_JR-0105546": "2026-10-15",
   "workday:workday/Workday:/job/USAVAReston/Site-Reliability-Engineer--US-Federal-_JR-0110896": "2026-10-21",
   "workday:workday/Workday:/job/USAVAReston/Sr-IAM-Cybersecurity-Engineer--Enterprise-Identity_JR-0111070": "2026-10-28",
-  "workday:workday/Workday:/job/USAVAReston/Sr-Site-Reliability-Engineer--US-Federal-_JR-0105486": "2026-10-15",
-  "workday:workday/Workday:/job/USAVAReston/Sr-Site-Reliability-Engineer--US-Federal-_JR-0109129": "2026-10-04"
+  "workday:workday/Workday:/job/USAVAReston/Sr-Site-Reliability-Engineer--US-Federal-_JR-0105486": "2026-10-15"
 }
