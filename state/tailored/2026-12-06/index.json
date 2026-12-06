@@ -124,5 +124,33 @@
     "matched_skills": 20,
     "pdf": "state/tailored/2026-12-06/zscaler-sr-staff-software-engineer-full-stack-87-41708007.pdf",
     "docx": "state/tailored/2026-12-06/zscaler-sr-staff-software-engineer-full-stack-87-41708007.docx"
+  },
+  {
+    "job_id": "weworkremotely:intermedia-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "company": "Intermedia",
+    "role": "Forward Deployed Engineer",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "score": 98,
+    "source": "weworkremotely",
+    "coverage": 94,
+    "jd_skills": 16,
+    "matched_skills": 15,
+    "pdf": "state/tailored/2026-12-06/intermedia-forward-deployed-engineer-98-mingjobs.pdf",
+    "docx": "state/tailored/2026-12-06/intermedia-forward-deployed-engineer-98-mingjobs.docx"
+  },
+  {
+    "job_id": "remoteok:1138623",
+    "company": "Assignar",
+    "role": "Forward Deployed Engineer (Brisbane)",
+    "location": "Oceania",
+    "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+    "score": 93,
+    "source": "remoteok",
+    "coverage": 100,
+    "jd_skills": 14,
+    "matched_skills": 14,
+    "pdf": "state/tailored/2026-12-06/assignar-forward-deployed-engineer-brisbane-93-1138623.pdf",
+    "docx": "state/tailored/2026-12-06/assignar-forward-deployed-engineer-brisbane-93-1138623.docx"
   }
 ]
