@@ -1,5 +1,6 @@
 {
   "ashby:airbyte:5930fed9-c4f6-43c3-87be-3402c2c46489": "2026-10-29",
+  "ashby:crusoe:40033c38-88a2-4d77-b172-2f9d9d29ffbe": "2026-12-08",
   "ashby:crusoe:817b6af3-de5b-4f23-b995-e4aa500bc261": "2026-11-03",
   "ashby:crusoe:9a183c7b-31d0-4814-8f0f-b0beecfd4922": "2026-11-10",
   "ashby:elevenlabs:31a6f0f4-8e1d-4d77-9d00-026ed12213f2": "2026-10-12",
@@ -134,6 +135,8 @@
   "greenhouse:mongodb:8429866": "2026-12-02",
   "greenhouse:mongodb:8439327": "2026-12-08",
   "greenhouse:mongodb:8446433": "2026-12-08",
+  "greenhouse:mongodb:8463009": "2026-12-08",
+  "greenhouse:mongodb:8463012": "2026-12-08",
   "greenhouse:nextdoor:8403785": "2026-11-20",
   "greenhouse:nextdoor:8403853": "2026-11-20",
   "greenhouse:nextdoor:8403856": "2026-11-20",
@@ -206,6 +209,7 @@
   "weworkremotely:mercury-senior-infrastructure-engineer": "2026-12-04",
   "weworkremotely:mercury-senior-infrastructure-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-05",
   "weworkremotely:mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-08",
+  "weworkremotely:okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": "2026-12-08",
   "weworkremotely:paxos-senior-application-security-engineer": "2026-11-27",
   "weworkremotely:paxos-senior-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-05",
   "weworkremotely:ping-identity-senior-site-reliability-engineer": "2026-12-04",
