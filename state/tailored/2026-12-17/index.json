@@ -152,5 +152,33 @@
     "matched_skills": 15,
     "pdf": "state/tailored/2026-12-17/salesforce-software-engineering-lmts-backend-distributed-systems-86-jr338174.pdf",
     "docx": "state/tailored/2026-12-17/salesforce-software-engineering-lmts-backend-distributed-systems-86-jr338174.docx"
+  },
+  {
+    "job_id": "greenhouse:affirm:7833950003",
+    "company": "affirm",
+    "role": "Staff Software Engineer, Backend (Online Storage)",
+    "location": "Remote US",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7833950003",
+    "score": 96,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-17/affirm-staff-software-engineer-backend-online-storage-96-33950003.pdf",
+    "docx": "state/tailored/2026-12-17/affirm-staff-software-engineer-backend-online-storage-96-33950003.docx"
+  },
+  {
+    "job_id": "greenhouse:affirm:7833952003",
+    "company": "affirm",
+    "role": "Staff Software Engineer, Backend (Online Storage)",
+    "location": "Remote US",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7833952003",
+    "score": 96,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-17/affirm-staff-software-engineer-backend-online-storage-96-33952003.pdf",
+    "docx": "state/tailored/2026-12-17/affirm-staff-software-engineer-backend-online-storage-96-33952003.docx"
   }
 ]
