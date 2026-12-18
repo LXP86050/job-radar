@@ -82,5 +82,33 @@
     "matched_skills": 10,
     "pdf": "state/tailored/2026-12-18/nuro-staff-software-engineer-routing-88-7280336.pdf",
     "docx": "state/tailored/2026-12-18/nuro-staff-software-engineer-routing-88-7280336.docx"
+  },
+  {
+    "job_id": "remoteok:1139093",
+    "company": "NVIDIA",
+    "role": "Staff Software Engineer, Full Stack",
+    "location": "US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+    "score": 90,
+    "source": "remoteok",
+    "coverage": 95,
+    "jd_skills": 22,
+    "matched_skills": 21,
+    "pdf": "state/tailored/2026-12-18/nvidia-staff-software-engineer-full-stack-90-1139093.pdf",
+    "docx": "state/tailored/2026-12-18/nvidia-staff-software-engineer-full-stack-90-1139093.docx"
+  },
+  {
+    "job_id": "ashby:elevenlabs:ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+    "company": "elevenlabs",
+    "role": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+    "location": "",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+    "score": 85,
+    "source": "ashby",
+    "coverage": 100,
+    "jd_skills": 15,
+    "matched_skills": 15,
+    "pdf": "state/tailored/2026-12-18/elevenlabs-full-stack-engineer-backend-leaning-platform-engineering-85-4576c5e0.pdf",
+    "docx": "state/tailored/2026-12-18/elevenlabs-full-stack-engineer-backend-leaning-platform-engineering-85-4576c5e0.docx"
   }
 ]
