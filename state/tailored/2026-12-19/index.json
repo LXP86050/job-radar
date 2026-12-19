@@ -110,5 +110,33 @@
     "matched_skills": 20,
     "pdf": "state/tailored/2026-12-19/capitalone-full-stack-engineer-5-global-payment-network-87-10038061.pdf",
     "docx": "state/tailored/2026-12-19/capitalone-full-stack-engineer-5-global-payment-network-87-10038061.docx"
+  },
+  {
+    "job_id": "remoteok:1139236",
+    "company": "Motorola Solutions",
+    "role": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+    "location": "Latin America",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+    "score": 94,
+    "source": "remoteok",
+    "coverage": 95,
+    "jd_skills": 22,
+    "matched_skills": 21,
+    "pdf": "state/tailored/2026-12-19/motorola-solutions-senior-full-stack-software-engineer-c-net-and-angular-94-1139236.pdf",
+    "docx": "state/tailored/2026-12-19/motorola-solutions-senior-full-stack-software-engineer-c-net-and-angular-94-1139236.docx"
+  },
+  {
+    "job_id": "weworkremotely:cribl-sr-software-engineer-search?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "company": "Cribl",
+    "role": "Sr Software Engineer, Search",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/cribl-sr-software-engineer-search?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "score": 92,
+    "source": "weworkremotely",
+    "coverage": 92,
+    "jd_skills": 13,
+    "matched_skills": 12,
+    "pdf": "state/tailored/2026-12-19/cribl-sr-software-engineer-search-92-mingjobs.pdf",
+    "docx": "state/tailored/2026-12-19/cribl-sr-software-engineer-search-92-mingjobs.docx"
   }
 ]
