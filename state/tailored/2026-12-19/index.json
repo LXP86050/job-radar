@@ -54,5 +54,61 @@
     "matched_skills": 9,
     "pdf": "state/tailored/2026-12-19/salesforce-software-engineering-lmts-89-jr373317.pdf",
     "docx": "state/tailored/2026-12-19/salesforce-software-engineering-lmts-89-jr373317.docx"
+  },
+  {
+    "job_id": "greenhouse:flexport:7819181",
+    "company": "flexport",
+    "role": "Staff Software Engineer, Autonomous Freight Systems",
+    "location": "San Francisco",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/7819181",
+    "score": 95,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-19/flexport-staff-software-engineer-autonomous-freight-systems-95-7819181.pdf",
+    "docx": "state/tailored/2026-12-19/flexport-staff-software-engineer-autonomous-freight-systems-95-7819181.docx"
+  },
+  {
+    "job_id": "greenhouse:coinbase:6784618",
+    "company": "coinbase",
+    "role": "Staff Software Engineer",
+    "location": "US - Remote Zone 1 (Job Requisitions Only)",
+    "url": "https://www.coinbase.com/careers/positions/6784618?gh_jid=6784618",
+    "score": 94,
+    "source": "greenhouse",
+    "coverage": 94,
+    "jd_skills": 17,
+    "matched_skills": 16,
+    "pdf": "state/tailored/2026-12-19/coinbase-staff-software-engineer-94-6784618.pdf",
+    "docx": "state/tailored/2026-12-19/coinbase-staff-software-engineer-94-6784618.docx"
+  },
+  {
+    "job_id": "greenhouse:vercel:5649459004",
+    "company": "vercel",
+    "role": "Software Engineer, Trust & Safety",
+    "location": "Office - New York City",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
+    "score": 93,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 12,
+    "matched_skills": 12,
+    "pdf": "state/tailored/2026-12-19/vercel-software-engineer-trust-safety-93-49459004.pdf",
+    "docx": "state/tailored/2026-12-19/vercel-software-engineer-trust-safety-93-49459004.docx"
+  },
+  {
+    "job_id": "workday:capitalone/Capital_One:/job/Riverwoods-IL/Full-Stack-Engineer-5--Global-Payment-Network-_R1003806-1",
+    "company": "capitalone",
+    "role": "Full Stack Engineer 5 (Global Payment Network)",
+    "location": "2 Locations",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-5--Global-Payment-Network-_R1003806-1",
+    "score": 87,
+    "source": "workday",
+    "coverage": 100,
+    "jd_skills": 20,
+    "matched_skills": 20,
+    "pdf": "state/tailored/2026-12-19/capitalone-full-stack-engineer-5-global-payment-network-87-10038061.pdf",
+    "docx": "state/tailored/2026-12-19/capitalone-full-stack-engineer-5-global-payment-network-87-10038061.docx"
   }
 ]
