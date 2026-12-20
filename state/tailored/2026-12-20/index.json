@@ -1,1 +1,72 @@
-[]
+[
+  {
+    "job_id": "greenhouse:coinbase:8304034",
+    "company": "coinbase",
+    "role": "Senior Software Engineer",
+    "location": "US - Remote Zone 1 (Job Requisitions Only)",
+    "url": "https://www.coinbase.com/careers/positions/8304034?gh_jid=8304034",
+    "score": 96,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-20/coinbase-senior-software-engineer-96-8304034.pdf",
+    "docx": "state/tailored/2026-12-20/coinbase-senior-software-engineer-96-8304034.docx"
+  },
+  {
+    "job_id": "greenhouse:roblox:8287853",
+    "company": "roblox",
+    "role": "Senior Software Engineer, Realtime Analytics Platform",
+    "location": "San Mateo, CA",
+    "url": "https://careers.roblox.com/jobs/8287853?gh_jid=8287853",
+    "score": 94,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 12,
+    "matched_skills": 12,
+    "pdf": "state/tailored/2026-12-20/roblox-senior-software-engineer-realtime-analytics-platform-94-8287853.pdf",
+    "docx": "state/tailored/2026-12-20/roblox-senior-software-engineer-realtime-analytics-platform-94-8287853.docx"
+  },
+  {
+    "job_id": "greenhouse:roblox:8042578",
+    "company": "roblox",
+    "role": "Senior Software Engineer, Data Infrastructure Compute",
+    "location": "San Mateo, CA",
+    "url": "https://careers.roblox.com/jobs/8042578?gh_jid=8042578",
+    "score": 92,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 9,
+    "matched_skills": 9,
+    "pdf": "state/tailored/2026-12-20/roblox-senior-software-engineer-data-infrastructure-compute-92-8042578.pdf",
+    "docx": "state/tailored/2026-12-20/roblox-senior-software-engineer-data-infrastructure-compute-92-8042578.docx"
+  },
+  {
+    "job_id": "remoteok:1139276",
+    "company": "CrowdStrike",
+    "role": "Software Engineer III - AI SDLC Engineer (Remote)",
+    "location": "US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+    "score": 90,
+    "source": "remoteok",
+    "coverage": 100,
+    "jd_skills": 9,
+    "matched_skills": 9,
+    "pdf": "state/tailored/2026-12-20/crowdstrike-software-engineer-iii-ai-sdlc-engineer-remote-90-1139276.pdf",
+    "docx": "state/tailored/2026-12-20/crowdstrike-software-engineer-iii-ai-sdlc-engineer-remote-90-1139276.docx"
+  },
+  {
+    "job_id": "workday:capitalone/Capital_One:/job/Chicago-IL/Full-Stack-Engineer-5_R1004161-2",
+    "company": "capitalone",
+    "role": "Full Stack Engineer 5",
+    "location": "3 Locations",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-Stack-Engineer-5_R1004161-2",
+    "score": 87,
+    "source": "workday",
+    "coverage": 100,
+    "jd_skills": 20,
+    "matched_skills": 20,
+    "pdf": "state/tailored/2026-12-20/capitalone-full-stack-engineer-5-87-10041612.pdf",
+    "docx": "state/tailored/2026-12-20/capitalone-full-stack-engineer-5-87-10041612.docx"
+  }
+]
