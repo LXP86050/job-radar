@@ -1,0 +1,72 @@
+[
+  {
+    "job_id": "workday:salesforce/External_Career_Site:/job/California---San-Francisco/Lead-AI-Engineer---Agent-Optimization---RL_JR373421",
+    "company": "salesforce",
+    "role": "Lead AI Engineer - Agent Optimization & RL",
+    "location": "3 Locations",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Lead-AI-Engineer---Agent-Optimization---RL_JR373421",
+    "score": 94,
+    "source": "workday",
+    "coverage": 100,
+    "jd_skills": 8,
+    "matched_skills": 8,
+    "pdf": "state/tailored/2026-12-22/salesforce-lead-ai-engineer-agent-optimization-rl-94-jr373421.pdf",
+    "docx": "state/tailored/2026-12-22/salesforce-lead-ai-engineer-agent-optimization-rl-94-jr373421.docx"
+  },
+  {
+    "job_id": "workday:salesforce/External_Career_Site:/job/Norway---Oslo/Forward-Deployed-Engineer_JR373378",
+    "company": "salesforce",
+    "role": "Forward Deployed Engineer",
+    "location": "Norway - Oslo",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Norway---Oslo/Forward-Deployed-Engineer_JR373378",
+    "score": 94,
+    "source": "workday",
+    "coverage": 100,
+    "jd_skills": 9,
+    "matched_skills": 9,
+    "pdf": "state/tailored/2026-12-22/salesforce-forward-deployed-engineer-94-jr373378.pdf",
+    "docx": "state/tailored/2026-12-22/salesforce-forward-deployed-engineer-94-jr373378.docx"
+  },
+  {
+    "job_id": "workday:salesforce/External_Career_Site:/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1",
+    "company": "salesforce",
+    "role": "Staff Software Engineer, Data Infrastructure",
+    "location": "4 Locations",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1",
+    "score": 92,
+    "source": "workday",
+    "coverage": 100,
+    "jd_skills": 11,
+    "matched_skills": 11,
+    "pdf": "state/tailored/2026-12-22/salesforce-staff-software-engineer-data-infrastructure-92-r3633051.pdf",
+    "docx": "state/tailored/2026-12-22/salesforce-staff-software-engineer-data-infrastructure-92-r3633051.docx"
+  },
+  {
+    "job_id": "greenhouse:cloudflare:8164694",
+    "company": "cloudflare",
+    "role": "Senior Software Engineer - Addressing Team",
+    "location": "Austin, TX",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8164694?gh_jid=8164694",
+    "score": 86,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 8,
+    "matched_skills": 8,
+    "pdf": "state/tailored/2026-12-22/cloudflare-senior-software-engineer-addressing-team-86-8164694.pdf",
+    "docx": "state/tailored/2026-12-22/cloudflare-senior-software-engineer-addressing-team-86-8164694.docx"
+  },
+  {
+    "job_id": "greenhouse:twilio:8400397",
+    "company": "twilio",
+    "role": "Senior Platform Engineer - Agentic Engineering",
+    "location": "Remote - US",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8400397",
+    "score": 86,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 6,
+    "matched_skills": 6,
+    "pdf": "state/tailored/2026-12-22/twilio-senior-platform-engineer-agentic-engineering-86-8400397.pdf",
+    "docx": "state/tailored/2026-12-22/twilio-senior-platform-engineer-agentic-engineering-86-8400397.docx"
+  }
+]
