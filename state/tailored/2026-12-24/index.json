@@ -54,5 +54,33 @@
     "matched_skills": 10,
     "pdf": "state/tailored/2026-12-24/tailscale-software-engineer-infrastructure-tooling-87-66948005.pdf",
     "docx": "state/tailored/2026-12-24/tailscale-software-engineer-infrastructure-tooling-87-66948005.docx"
+  },
+  {
+    "job_id": "greenhouse:reddit:6909093",
+    "company": "reddit",
+    "role": "Senior Software Engineer, Ads",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/6909093",
+    "score": 95,
+    "source": "greenhouse",
+    "coverage": 92,
+    "jd_skills": 13,
+    "matched_skills": 12,
+    "pdf": "state/tailored/2026-12-24/reddit-senior-software-engineer-ads-95-6909093.pdf",
+    "docx": "state/tailored/2026-12-24/reddit-senior-software-engineer-ads-95-6909093.docx"
+  },
+  {
+    "job_id": "weworkremotely:trm-labs-software-engineer-marketing-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "company": "TRM Labs",
+    "role": "Software Engineer, Marketing AI & Automation",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "score": 89,
+    "source": "weworkremotely",
+    "coverage": 100,
+    "jd_skills": 9,
+    "matched_skills": 9,
+    "pdf": "state/tailored/2026-12-24/trm-labs-software-engineer-marketing-ai-automation-89-dminjobs.pdf",
+    "docx": "state/tailored/2026-12-24/trm-labs-software-engineer-marketing-ai-automation-89-dminjobs.docx"
   }
 ]
