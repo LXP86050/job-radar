@@ -1,0 +1,58 @@
+[
+  {
+    "job_id": "remoteok:1139441",
+    "company": "agiloft",
+    "role": "Staff Software Engineer - Backend",
+    "location": "US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
+    "score": 97,
+    "source": "remoteok",
+    "coverage": 96,
+    "jd_skills": 25,
+    "matched_skills": 24,
+    "pdf": "state/tailored/2026-12-24/agiloft-staff-software-engineer-backend-97-1139441.pdf",
+    "docx": "state/tailored/2026-12-24/agiloft-staff-software-engineer-backend-97-1139441.docx"
+  },
+  {
+    "job_id": "greenhouse:thetradedesk:5332994007",
+    "company": "thetradedesk",
+    "role": "Lead Staff Software Engineer, Policy Store",
+    "location": "Denver",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5332994007",
+    "score": 95,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 11,
+    "matched_skills": 11,
+    "pdf": "state/tailored/2026-12-24/thetradedesk-lead-staff-software-engineer-policy-store-95-32994007.pdf",
+    "docx": "state/tailored/2026-12-24/thetradedesk-lead-staff-software-engineer-policy-store-95-32994007.docx"
+  },
+  {
+    "job_id": "greenhouse:tailscale:4766957005",
+    "company": "tailscale",
+    "role": "Software Engineer, Infrastructure & Tooling",
+    "location": "Remote (Canada), Remote (United States)",
+    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766957005",
+    "score": 87,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-24/tailscale-software-engineer-infrastructure-tooling-87-66957005.pdf",
+    "docx": "state/tailored/2026-12-24/tailscale-software-engineer-infrastructure-tooling-87-66957005.docx"
+  },
+  {
+    "job_id": "greenhouse:tailscale:4766948005",
+    "company": "tailscale",
+    "role": "Software Engineer, Infrastructure & Tooling",
+    "location": "Remote (Canada), Remote (United States)",
+    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766948005",
+    "score": 87,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-24/tailscale-software-engineer-infrastructure-tooling-87-66948005.pdf",
+    "docx": "state/tailored/2026-12-24/tailscale-software-engineer-infrastructure-tooling-87-66948005.docx"
+  }
+]
