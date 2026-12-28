@@ -15,7 +15,6 @@
   "ashby:perplexity:190962f1-a955-4690-8025-6943dcbf063c": "2026-11-13",
   "ashby:perplexity:4c316774-abea-47d9-b681-5fdc005e4229": "2026-11-16",
   "ashby:perplexity:5149f625-1c76-4ca1-b076-7b81ed23c758": "2026-11-16",
-  "ashby:perplexity:5fe2b80d-9d59-42bb-90e6-9a0b78d7d403": "2026-10-28",
   "ashby:perplexity:63abf041-c7ba-4bd6-840c-1a4ac7925dee": "2026-12-14",
   "ashby:posthog:1464036f-94d5-4dbd-aef8-fe99246a26d4": "2026-11-17",
   "ashby:ramp:6075e1dc-c833-4e27-a789-61d3a596c66c": "2026-11-06",
@@ -80,9 +79,6 @@
   "greenhouse:fivetran:7796439003": "2026-12-22",
   "greenhouse:fivetran:7894565003": "2026-10-30",
   "greenhouse:fivetran:7990752003": "2026-11-17",
-  "greenhouse:fivetran:8047327003": "2026-10-28",
-  "greenhouse:fivetran:8047340003": "2026-10-28",
-  "greenhouse:fivetran:8047657003": "2026-10-28",
   "greenhouse:fivetran:8075733003": "2026-11-03",
   "greenhouse:fivetran:8167896003": "2026-11-03",
   "greenhouse:flexport:8160833": "2026-11-04",
@@ -264,7 +260,6 @@
   "workday:capitalone/Capital_One:/job/Richmond-VA/Cloud-Engineer-4--Managing-Individual-Contributor----Core-Technologies---AWS--Python--Gen-AI-Tooling_R1007707-1": "2026-12-23",
   "workday:capitalone/Capital_One:/job/Riverwoods-IL/Security-Engineer-4---Akamai_R1006879-1": "2026-12-05",
   "workday:citi/2:/job/Irving-Texas-United-States/Enterprise-Architecture-Manager--Senior-Vice-President_261003312-1": "2026-11-05",
-  "workday:citi/2:/job/Irving-Texas-United-States/Sr-Low-Latency-Enterprise-Solutions-Architect---VP_261003607": "2026-10-28",
   "workday:hpe/Jobsathpe:/job/All-Michigan-United-States-of-America/Vulnerability-Security-Engineer_1218003-2": "2026-11-03",
   "workday:hpe/Jobsathpe:/job/Durham-North-Carolina-United-States-of-America/Principal-Platform-Engineer---Kubernetes-Reliability-and-Distributed-Systems_1215296-2": "2026-11-10",
   "workday:hpe/Jobsathpe:/job/Spring-Texas-United-States-of-America/Lead-Agentic-AI-Offensive-Security-Engineer_1218093-2": "2026-11-05",
@@ -292,6 +287,5 @@
   "workday:workday/Workday:/job/USA-GA-Atlanta/Senior-Cybersecurity-Engineer---Enterprise-Security-Engineering_JR-0111221": "2026-11-04",
   "workday:workday/Workday:/job/USA-GA-Atlanta/Senior-Cybersecurity-Engineer---Network-Security_JR-0109368": "2026-11-09",
   "workday:workday/Workday:/job/USA-IL-Remote/Enterprise-Architect--Presales-Solution-Engineer---Identity_JR-0111473": "2026-11-12",
-  "workday:workday/Workday:/job/USA-NY-New-York-City/Enterprise-Architect--Solutions-Engineer---Identity_JR-0111619": "2026-11-14",
-  "workday:workday/Workday:/job/USAVAReston/Sr-IAM-Cybersecurity-Engineer--Enterprise-Identity_JR-0111070": "2026-10-28"
+  "workday:workday/Workday:/job/USA-NY-New-York-City/Enterprise-Architect--Solutions-Engineer---Identity_JR-0111619": "2026-11-14"
 }
