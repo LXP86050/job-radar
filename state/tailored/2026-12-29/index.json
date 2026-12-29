@@ -82,5 +82,33 @@
     "matched_skills": 9,
     "pdf": "state/tailored/2026-12-29/robinhood-senior-software-engineer-observability-85-8265786.pdf",
     "docx": "state/tailored/2026-12-29/robinhood-senior-software-engineer-observability-85-8265786.docx"
+  },
+  {
+    "job_id": "greenhouse:roblox:8042572",
+    "company": "roblox",
+    "role": "Senior Software Engineer, Data Infrastructure",
+    "location": "San Mateo, CA",
+    "url": "https://careers.roblox.com/jobs/8042572?gh_jid=8042572",
+    "score": 92,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 9,
+    "matched_skills": 9,
+    "pdf": "state/tailored/2026-12-29/roblox-senior-software-engineer-data-infrastructure-92-8042572.pdf",
+    "docx": "state/tailored/2026-12-29/roblox-senior-software-engineer-data-infrastructure-92-8042572.docx"
+  },
+  {
+    "job_id": "remoteok:1139558",
+    "company": "NVIDIA",
+    "role": "Cloud Services Software Engineer",
+    "location": "US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+    "score": 86,
+    "source": "remoteok",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-29/nvidia-cloud-services-software-engineer-86-1139558.pdf",
+    "docx": "state/tailored/2026-12-29/nvidia-cloud-services-software-engineer-86-1139558.docx"
   }
 ]
