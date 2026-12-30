@@ -96,5 +96,33 @@
     "matched_skills": 8,
     "pdf": "state/tailored/2026-12-30/robinhood-backend-software-engineer-credit-cards-banking-86-8486080.pdf",
     "docx": "state/tailored/2026-12-30/robinhood-backend-software-engineer-credit-cards-banking-86-8486080.docx"
+  },
+  {
+    "job_id": "workday:salesforce/External_Career_Site:/job/California---San-Francisco/Software-Engineering-SMTS_JR357622",
+    "company": "salesforce",
+    "role": "Software Engineering SMTS",
+    "location": "California - San Francisco",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR357622",
+    "score": 87,
+    "source": "workday",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-30/salesforce-software-engineering-smts-87-jr357622.pdf",
+    "docx": "state/tailored/2026-12-30/salesforce-software-engineering-smts-87-jr357622.docx"
+  },
+  {
+    "job_id": "greenhouse:cloudflare:8088751",
+    "company": "cloudflare",
+    "role": "Software Engineer, Cloudflare Network Interconnect",
+    "location": "Austin, TX",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8088751?gh_jid=8088751",
+    "score": 86,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 10,
+    "matched_skills": 10,
+    "pdf": "state/tailored/2026-12-30/cloudflare-software-engineer-cloudflare-network-interconnect-86-8088751.pdf",
+    "docx": "state/tailored/2026-12-30/cloudflare-software-engineer-cloudflare-network-interconnect-86-8088751.docx"
   }
 ]
