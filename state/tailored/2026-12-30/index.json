@@ -1,0 +1,30 @@
+[
+  {
+    "job_id": "greenhouse:zoominfo:8993058002",
+    "company": "zoominfo",
+    "role": "Senior Software Engineer",
+    "location": "Bethesda",
+    "url": "https://www.zoominfo.com/careers?gh_jid=8993058002",
+    "score": 95,
+    "source": "greenhouse",
+    "coverage": 96,
+    "jd_skills": 25,
+    "matched_skills": 24,
+    "pdf": "state/tailored/2026-12-30/zoominfo-senior-software-engineer-95-93058002.pdf",
+    "docx": "state/tailored/2026-12-30/zoominfo-senior-software-engineer-95-93058002.docx"
+  },
+  {
+    "job_id": "greenhouse:toast:8162174",
+    "company": "toast",
+    "role": "Senior Software Engineer, Consumer",
+    "location": "Boston, Massachusetts, USA",
+    "url": "https://careers.toasttab.com/jobs?gh_jid=8162174",
+    "score": 94,
+    "source": "greenhouse",
+    "coverage": 100,
+    "jd_skills": 12,
+    "matched_skills": 12,
+    "pdf": "state/tailored/2026-12-30/toast-senior-software-engineer-consumer-94-8162174.pdf",
+    "docx": "state/tailored/2026-12-30/toast-senior-software-engineer-consumer-94-8162174.docx"
+  }
+]
